@@ -28,10 +28,24 @@ const app = express();
 app.use(express.json());
 
 // Enable CORS
+const allowedOrigins = [
+    'http://localhost:5173',
+    'http://localhost:8080',
+    'https://dr-shevale-server.onrender.com',
+    process.env.CLIENT_URL || 'http://localhost:3000'
+];
+
 app.use(cors({
-    origin: ['http://localhost:5173', 'http://localhost:8080'],
+    origin: (origin, callback) => {
+        if (!origin || allowedOrigins.includes(origin)) {
+            callback(null, true);
+        } else {
+            callback(new Error('Not allowed by CORS'));
+        }
+    },
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
-    allowedHeaders: ['Content-Type', 'Authorization']
+    allowedHeaders: ['Content-Type', 'Authorization'],
+    credentials: true
 }));
 
 // Mount routers
