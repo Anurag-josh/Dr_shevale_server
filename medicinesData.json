@@ -1,0 +1,1042 @@
+[
+    {
+        "genericName": "Atorvastatin",
+        "shortName": "ATOR",
+        "brands": [
+            "Atorva",
+            "Lipitor",
+            "Storvas",
+            "Tonact"
+        ],
+        "category": "Statin",
+        "commonDoses": [
+            "5 mg",
+            "10 mg",
+            "20 mg",
+            "40 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Cholesterol control",
+        "isCombination": false
+    },
+    {
+        "genericName": "Rosuvastatin",
+        "shortName": "ROSU",
+        "brands": [
+            "Rosuvas",
+            "Crestor",
+            "Rozavel"
+        ],
+        "category": "Statin",
+        "commonDoses": [
+            "5 mg",
+            "10 mg",
+            "20 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Cholesterol control",
+        "isCombination": false
+    },
+    {
+        "genericName": "Simvastatin",
+        "shortName": "SIMVA",
+        "brands": [
+            "Simvotin",
+            "Simcard"
+        ],
+        "category": "Statin",
+        "commonDoses": [
+            "10 mg",
+            "20 mg",
+            "40 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Cholesterol control",
+        "isCombination": false
+    },
+    {
+        "genericName": "Pitavastatin",
+        "shortName": "PITA",
+        "brands": [
+            "Pitava",
+            "Pitanova"
+        ],
+        "category": "Statin",
+        "commonDoses": [
+            "1 mg",
+            "2 mg",
+            "4 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Cholesterol control",
+        "isCombination": false
+    },
+    {
+        "genericName": "Pravastatin",
+        "shortName": "PRAVA",
+        "brands": [
+            "Pravachol"
+        ],
+        "category": "Statin",
+        "commonDoses": [
+            "10 mg",
+            "20 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Cholesterol control",
+        "isCombination": false
+    },
+    {
+        "genericName": "Telmisartan",
+        "shortName": "TELMI",
+        "brands": [
+            "Telma",
+            "Telsartan",
+            "Cresar",
+            "Telmikind"
+        ],
+        "category": "ARB",
+        "commonDoses": [
+            "20 mg",
+            "40 mg",
+            "80 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Hypertension",
+        "isCombination": false
+    },
+    {
+        "genericName": "Losartan",
+        "shortName": "LOS",
+        "brands": [
+            "Losar",
+            "Repace",
+            "Losacar"
+        ],
+        "category": "ARB",
+        "commonDoses": [
+            "25 mg",
+            "50 mg",
+            "100 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Hypertension",
+        "isCombination": false
+    },
+    {
+        "genericName": "Olmesartan",
+        "shortName": "OLM",
+        "brands": [
+            "Olmezest",
+            "Olvance"
+        ],
+        "category": "ARB",
+        "commonDoses": [
+            "20 mg",
+            "40 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Hypertension",
+        "isCombination": false
+    },
+    {
+        "genericName": "Valsartan",
+        "shortName": "VAL",
+        "brands": [
+            "Valzaar",
+            "Diovan",
+            "Valent"
+        ],
+        "category": "ARB",
+        "commonDoses": [
+            "40 mg",
+            "80 mg",
+            "160 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Hypertension",
+        "isCombination": false
+    },
+    {
+        "genericName": "Irbesartan",
+        "shortName": "IRBE",
+        "brands": [
+            "Irovel",
+            "Irbeset"
+        ],
+        "category": "ARB",
+        "commonDoses": [
+            "150 mg",
+            "300 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Hypertension",
+        "isCombination": false
+    },
+    {
+        "genericName": "Azilsartan",
+        "shortName": "AZIL",
+        "brands": [
+            "Azilide"
+        ],
+        "category": "ARB",
+        "commonDoses": [
+            "40 mg",
+            "80 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Hypertension",
+        "isCombination": false
+    },
+    {
+        "genericName": "Amlodipine",
+        "shortName": "AMLO",
+        "brands": [
+            "Amlong",
+            "Amlopres",
+            "Norvasc",
+            "Amlovas"
+        ],
+        "category": "CCB",
+        "commonDoses": [
+            "2.5 mg",
+            "5 mg",
+            "10 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Hypertension",
+        "isCombination": false
+    },
+    {
+        "genericName": "Nifedipine",
+        "shortName": "NIFE",
+        "brands": [
+            "Nicardia",
+            "Nifedip"
+        ],
+        "category": "CCB",
+        "commonDoses": [
+            "10 mg",
+            "20 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Hypertension",
+        "isCombination": false
+    },
+    {
+        "genericName": "Diltiazem",
+        "shortName": "DIL",
+        "brands": [
+            "Dilzem",
+            "Cardizem"
+        ],
+        "category": "CCB",
+        "commonDoses": [
+            "30 mg",
+            "60 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart rate control",
+        "isCombination": false
+    },
+    {
+        "genericName": "Verapamil",
+        "shortName": "VERA",
+        "brands": [
+            "Calaptin",
+            "Veramil"
+        ],
+        "category": "CCB",
+        "commonDoses": [
+            "40 mg",
+            "80 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Arrhythmia",
+        "isCombination": false
+    },
+    {
+        "genericName": "Metoprolol",
+        "shortName": "METO",
+        "brands": [
+            "Metolar",
+            "Betaloc",
+            "Starpress"
+        ],
+        "category": "Beta Blocker",
+        "commonDoses": [
+            "25 mg",
+            "50 mg",
+            "100 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP, heart rate",
+        "isCombination": false
+    },
+    {
+        "genericName": "Atenolol",
+        "shortName": "ATENO",
+        "brands": [
+            "Aten",
+            "Tenormin"
+        ],
+        "category": "Beta Blocker",
+        "commonDoses": [
+            "25 mg",
+            "50 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": false
+    },
+    {
+        "genericName": "Bisoprolol",
+        "shortName": "BISO",
+        "brands": [
+            "Bisoheart",
+            "Concor",
+            "Biselect"
+        ],
+        "category": "Beta Blocker",
+        "commonDoses": [
+            "2.5 mg",
+            "5 mg",
+            "10 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart failure",
+        "isCombination": false
+    },
+    {
+        "genericName": "Carvedilol",
+        "shortName": "CARVI",
+        "brands": [
+            "Carca",
+            "Dilatrend",
+            "Carloc"
+        ],
+        "category": "Beta Blocker",
+        "commonDoses": [
+            "3.125 mg",
+            "6.25 mg",
+            "12.5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart failure",
+        "isCombination": false
+    },
+    {
+        "genericName": "Nebivolol",
+        "shortName": "NEBI",
+        "brands": [
+            "Nebicard",
+            "Nebilong"
+        ],
+        "category": "Beta Blocker",
+        "commonDoses": [
+            "2.5 mg",
+            "5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": false
+    },
+    {
+        "genericName": "Ramipril",
+        "shortName": "RAMI",
+        "brands": [
+            "Cardace",
+            "Ramistar"
+        ],
+        "category": "ACE Inhibitor",
+        "commonDoses": [
+            "2.5 mg",
+            "5 mg",
+            "10 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": false
+    },
+    {
+        "genericName": "Enalapril",
+        "shortName": "ENALA",
+        "brands": [
+            "Envas",
+            "Enapril"
+        ],
+        "category": "ACE Inhibitor",
+        "commonDoses": [
+            "2.5 mg",
+            "5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": false
+    },
+    {
+        "genericName": "Lisinopril",
+        "shortName": "LISI",
+        "brands": [
+            "Zestril",
+            "Listril"
+        ],
+        "category": "ACE Inhibitor",
+        "commonDoses": [
+            "5 mg",
+            "10 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": false
+    },
+    {
+        "genericName": "Perindopril",
+        "shortName": "PERI",
+        "brands": [
+            "Coversyl"
+        ],
+        "category": "ACE Inhibitor",
+        "commonDoses": [
+            "4 mg",
+            "8 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": false
+    },
+    {
+        "genericName": "Furosemide",
+        "shortName": "FURO",
+        "brands": [
+            "Lasix",
+            "Furix"
+        ],
+        "category": "Diuretic",
+        "commonDoses": [
+            "20 mg",
+            "40 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Fluid removal",
+        "isCombination": false
+    },
+    {
+        "genericName": "Torsemide",
+        "shortName": "TOR",
+        "brands": [
+            "Dytor",
+            "Torsinex"
+        ],
+        "category": "Diuretic",
+        "commonDoses": [
+            "5 mg",
+            "10 mg",
+            "20 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Fluid removal",
+        "isCombination": false
+    },
+    {
+        "genericName": "Spironolactone",
+        "shortName": "SPIRO",
+        "brands": [
+            "Aldactone",
+            "Spirotone"
+        ],
+        "category": "Diuretic",
+        "commonDoses": [
+            "25 mg",
+            "50 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart failure",
+        "isCombination": false
+    },
+    {
+        "genericName": "Hydrochlorothiazide",
+        "shortName": "HCT",
+        "brands": [
+            "Hydride"
+        ],
+        "category": "Diuretic",
+        "commonDoses": [
+            "12.5 mg",
+            "25 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": false
+    },
+    {
+        "genericName": "Metolazone",
+        "shortName": "METOZ",
+        "brands": [
+            "Metoz"
+        ],
+        "category": "Diuretic",
+        "commonDoses": [
+            "2.5 mg",
+            "5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Edema",
+        "isCombination": false
+    },
+    {
+        "genericName": "Aspirin",
+        "shortName": "ASP",
+        "brands": [
+            "Ecosprin",
+            "Disprin",
+            "Aspisol"
+        ],
+        "category": "Antiplatelet",
+        "commonDoses": [
+            "75 mg",
+            "150 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Clopidogrel",
+        "shortName": "CLOPI",
+        "brands": [
+            "Clopitab",
+            "Plavix",
+            "Clopilet"
+        ],
+        "category": "Antiplatelet",
+        "commonDoses": [
+            "75 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Ticagrelor",
+        "shortName": "TICA",
+        "brands": [
+            "Brilinta"
+        ],
+        "category": "Antiplatelet",
+        "commonDoses": [
+            "90 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Prasugrel",
+        "shortName": "PRASU",
+        "brands": [
+            "Effient"
+        ],
+        "category": "Antiplatelet",
+        "commonDoses": [
+            "10 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Cilostazol",
+        "shortName": "CILO",
+        "brands": [
+            "Cilacar"
+        ],
+        "category": "Antiplatelet",
+        "commonDoses": [
+            "50 mg",
+            "100 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "PAD",
+        "isCombination": false
+    },
+    {
+        "genericName": "Apixaban",
+        "shortName": "APIX",
+        "brands": [
+            "Eliquis"
+        ],
+        "category": "Anticoagulant",
+        "commonDoses": [
+            "2.5 mg",
+            "5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Rivaroxaban",
+        "shortName": "RIVA",
+        "brands": [
+            "Xarelto"
+        ],
+        "category": "Anticoagulant",
+        "commonDoses": [
+            "10 mg",
+            "20 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Dabigatran",
+        "shortName": "DABI",
+        "brands": [
+            "Pradaxa"
+        ],
+        "category": "Anticoagulant",
+        "commonDoses": [
+            "110 mg",
+            "150 mg"
+        ],
+        "form": [
+            "Capsule"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Edoxaban",
+        "shortName": "EDOX",
+        "brands": [
+            "Savaysa"
+        ],
+        "category": "Anticoagulant",
+        "commonDoses": [
+            "30 mg",
+            "60 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Nitroglycerin",
+        "shortName": "NTG",
+        "brands": [
+            "Sorbitrate",
+            "Nitrofix"
+        ],
+        "category": "Antianginal",
+        "commonDoses": [
+            "2.5 mg",
+            "5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Chest pain",
+        "isCombination": false
+    },
+    {
+        "genericName": "Isosorbide Mononitrate",
+        "shortName": "ISMN",
+        "brands": [
+            "Monotrate",
+            "Imdur"
+        ],
+        "category": "Antianginal",
+        "commonDoses": [
+            "30 mg",
+            "60 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Chest pain",
+        "isCombination": false
+    },
+    {
+        "genericName": "Isosorbide Dinitrate",
+        "shortName": "ISDN",
+        "brands": [
+            "Sorbitrate"
+        ],
+        "category": "Antianginal",
+        "commonDoses": [
+            "5 mg",
+            "10 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Chest pain",
+        "isCombination": false
+    },
+    {
+        "genericName": "Ranolazine",
+        "shortName": "RANO",
+        "brands": [
+            "Ranexa",
+            "Rancv"
+        ],
+        "category": "Antianginal",
+        "commonDoses": [
+            "500 mg",
+            "1000 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Chronic angina",
+        "isCombination": false
+    },
+    {
+        "genericName": "Ivabradine",
+        "shortName": "IVA",
+        "brands": [
+            "Ivabrad",
+            "Coralan"
+        ],
+        "category": "Heart Rate",
+        "commonDoses": [
+            "5 mg",
+            "7.5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart rate control",
+        "isCombination": false
+    },
+    {
+        "genericName": "Amiodarone",
+        "shortName": "AMIO",
+        "brands": [
+            "Cordarone",
+            "Amicor"
+        ],
+        "category": "Antiarrhythmic",
+        "commonDoses": [
+            "100 mg",
+            "200 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Arrhythmia",
+        "isCombination": false
+    },
+    {
+        "genericName": "Digoxin",
+        "shortName": "DIG",
+        "brands": [
+            "Lanoxin"
+        ],
+        "category": "Cardiac Glycoside",
+        "commonDoses": [
+            "0.25 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart failure",
+        "isCombination": false
+    },
+    {
+        "genericName": "Sotalol",
+        "shortName": "SOTA",
+        "brands": [
+            "Sotacor"
+        ],
+        "category": "Antiarrhythmic",
+        "commonDoses": [
+            "80 mg",
+            "160 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Arrhythmia",
+        "isCombination": false
+    },
+    {
+        "genericName": "Sacubitril + Valsartan",
+        "shortName": "ARNI",
+        "brands": [
+            "Entresto",
+            "Azmarda"
+        ],
+        "category": "Heart Failure",
+        "commonDoses": [
+            "24/26 mg",
+            "49/51 mg",
+            "97/103 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart failure",
+        "isCombination": true
+    },
+    {
+        "genericName": "Telmisartan + Amlodipine",
+        "shortName": "TELMI-AM",
+        "brands": [
+            "Telma-AM",
+            "Telsartan-AM"
+        ],
+        "category": "Combination",
+        "commonDoses": [
+            "40/5 mg",
+            "40/10 mg",
+            "80/5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": true
+    },
+    {
+        "genericName": "Losartan + Hydrochlorothiazide",
+        "shortName": "LOS-HCT",
+        "brands": [
+            "Repace-H",
+            "Losar-H"
+        ],
+        "category": "Combination",
+        "commonDoses": [
+            "50/12.5 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": true
+    },
+    {
+        "genericName": "Amlodipine + Atenolol",
+        "shortName": "AMLO-ATENO",
+        "brands": [
+            "Amlokind-AT"
+        ],
+        "category": "Combination",
+        "commonDoses": [
+            "5/50 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "BP",
+        "isCombination": true
+    },
+    {
+        "genericName": "Atorvastatin + Aspirin",
+        "shortName": "ATOR-ASP",
+        "brands": [
+            "Ecosprin-AV",
+            "Storvas-AV"
+        ],
+        "category": "Combination",
+        "commonDoses": [
+            "10/75 mg",
+            "20/75 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart protection",
+        "isCombination": true
+    },
+    {
+        "genericName": "Rosuvastatin + Clopidogrel",
+        "shortName": "ROSU-CLO",
+        "brands": [
+            "Rosuvas-CV"
+        ],
+        "category": "Combination",
+        "commonDoses": [
+            "10/75 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Heart protection",
+        "isCombination": true
+    },
+    {
+        "genericName": "Nicorandil",
+        "shortName": "NICO",
+        "brands": [
+            "Nicoran"
+        ],
+        "category": "Antianginal",
+        "commonDoses": [
+            "5 mg",
+            "10 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Angina",
+        "isCombination": false
+    },
+    {
+        "genericName": "Trimetazidine",
+        "shortName": "TMZ",
+        "brands": [
+            "Flavedon"
+        ],
+        "category": "Metabolic",
+        "commonDoses": [
+            "35 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "Angina",
+        "isCombination": false
+    },
+    {
+        "genericName": "Heparin",
+        "shortName": "HEP",
+        "brands": [
+            "Heparin"
+        ],
+        "category": "Anticoagulant",
+        "commonDoses": [
+            "Injection"
+        ],
+        "form": [
+            "Injection"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Enoxaparin",
+        "shortName": "ENOX",
+        "brands": [
+            "Clexane"
+        ],
+        "category": "Anticoagulant",
+        "commonDoses": [
+            "Injection"
+        ],
+        "form": [
+            "Injection"
+        ],
+        "usage": "Blood thinner",
+        "isCombination": false
+    },
+    {
+        "genericName": "Dapagliflozin",
+        "shortName": "DAPA",
+        "brands": [
+            "Forxiga"
+        ],
+        "category": "Heart Failure",
+        "commonDoses": [
+            "10 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "HF, diabetes",
+        "isCombination": false
+    },
+    {
+        "genericName": "Empagliflozin",
+        "shortName": "EMPA",
+        "brands": [
+            "Jardiance"
+        ],
+        "category": "Heart Failure",
+        "commonDoses": [
+            "10 mg",
+            "25 mg"
+        ],
+        "form": [
+            "Tablet"
+        ],
+        "usage": "HF, diabetes",
+        "isCombination": false
+    }
+]
