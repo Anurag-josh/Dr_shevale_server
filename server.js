@@ -2,6 +2,7 @@ const express = require('express');
 const dotenv = require('dotenv');
 const cors = require('cors');
 const path = require('path');
+const https = require('https');
 const connectDB = require('./config/db');
 
 // Load env vars
@@ -63,6 +64,11 @@ app.use('/api/medicines', medicineRoutes);
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 
+// Base route
+app.get('/', (req, res) => {
+    res.status(200).send('API is running...');
+});
+
 // Health check route
 app.get('/health', (req, res) => {
     res.status(200).json({ success: true, message: 'Server is running' });
@@ -104,6 +110,20 @@ const server = app.listen(
     PORT,
     console.log(`Server running in ${process.env.NODE_ENV} mode on port ${PORT}`)
 );
+
+// Prevent Render from sleeping
+const PING_URL = "https://dr-shevale-server.onrender.com";
+setInterval(function() {
+    https.get(PING_URL, (res) => {
+        if (res.statusCode === 200 || res.statusCode === 404) {
+            console.log("Keep-alive ping sent successfully. Render instance active.");
+        } else {
+            console.log(`Keep-alive ping received status code: ${res.statusCode}`);
+        }
+    }).on('error', (e) => {
+        console.error(`Keep-alive ping got error: ${e.message}`);
+    });
+}, 10 * 60 * 1000); // 10 minutes
 
 // Handle unhandled promise rejections
 process.on('unhandledRejection', (err, promise) => {
