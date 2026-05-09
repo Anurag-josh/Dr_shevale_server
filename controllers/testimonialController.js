@@ -1,6 +1,13 @@
 const Testimonial = require('../models/Testimonial');
 const fs = require('fs');
 const path = require('path');
+const cloudinary = require('cloudinary').v2;
+
+cloudinary.config({
+    cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+    api_key: process.env.CLOUDINARY_API_KEY,
+    api_secret: process.env.CLOUDINARY_API_SECRET
+});
 
 // @desc    Get all testimonials
 // @route   GET /api/testimonials
@@ -23,8 +30,15 @@ exports.createTestimonial = async (req, res, next) => {
         const testimonialData = { ...req.body };
 
         if (req.file) {
-            // Map the video URL to the static path
-            testimonialData.video = `/uploads/videos/${req.file.filename}`;
+            const result = await cloudinary.uploader.upload(req.file.path, {
+                resource_type: 'video',
+                folder: 'testimonials'
+            });
+            testimonialData.video = result.secure_url;
+            
+            if (fs.existsSync(req.file.path)) {
+                fs.unlinkSync(req.file.path);
+            }
         } else if (!req.body.video) {
              return res.status(400).json({ success: false, error: 'Please upload a video file' });
         }
@@ -49,14 +63,23 @@ exports.updateTestimonial = async (req, res, next) => {
 
         const testimonialData = { ...req.body };
         if (req.file) {
-            // Delete old video if necessary
+            const result = await cloudinary.uploader.upload(req.file.path, {
+                resource_type: 'video',
+                folder: 'testimonials'
+            });
+            testimonialData.video = result.secure_url;
+            
+            if (fs.existsSync(req.file.path)) {
+                fs.unlinkSync(req.file.path);
+            }
+
+            // Delete old local video if necessary
             if (testimonial.video && testimonial.video.startsWith('/uploads/videos/')) {
                 const oldPath = path.join(__dirname, '..', testimonial.video);
                 if (fs.existsSync(oldPath)) {
                     fs.unlinkSync(oldPath);
                 }
             }
-            testimonialData.video = `/uploads/videos/${req.file.filename}`;
         }
 
         testimonial = await Testimonial.findByIdAndUpdate(req.params.id, testimonialData, {
