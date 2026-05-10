@@ -3,6 +3,9 @@ const dotenv = require('dotenv');
 const cors = require('cors');
 const path = require('path');
 const https = require('https');
+const helmet = require("helmet");
+const rateLimit = require("express-rate-limit");
+
 const connectDB = require('./config/db');
 
 // Load env vars
@@ -22,11 +25,23 @@ const patientRoutes = require('./routes/patientRoutes');
 const prescriptionRoutes = require('./routes/prescriptionRoutes');
 const medicineRoutes = require('./routes/medicineRoutes');
 
-
 const app = express();
+
+// Security middleware
+app.use(helmet());
 
 // Body parser
 app.use(express.json());
+
+// Rate limiter for admin routes
+const limiter = rateLimit({
+    windowMs: 10 * 60 * 1000, // 10 minutes
+    max: 5,
+    message: "Too many requests. Try again later."
+});
+
+// Apply limiter to admin routes
+app.use("/api/admin", limiter);
 
 // Enable CORS
 const allowedOrigins = [
@@ -60,9 +75,8 @@ app.use('/api/patients', patientRoutes);
 app.use('/api/prescriptions', prescriptionRoutes);
 app.use('/api/medicines', medicineRoutes);
 
-// Set real static folder for uploads
+// Static uploads folder
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
-
 
 // Base route
 app.get('/', (req, res) => {
@@ -71,7 +85,10 @@ app.get('/', (req, res) => {
 
 // Health check route
 app.get('/health', (req, res) => {
-    res.status(200).json({ success: true, message: 'Server is running' });
+    res.status(200).json({
+        success: true,
+        message: 'Server is running'
+    });
 });
 
 // Error handler middleware
@@ -84,6 +101,7 @@ app.use((err, req, res, next) => {
     // Mongoose validation error
     if (err.name === 'ValidationError') {
         const message = Object.values(err.errors).map(val => val.message);
+
         return res.status(400).json({
             success: false,
             error: message
@@ -108,12 +126,17 @@ const PORT = process.env.PORT || 5000;
 
 const server = app.listen(
     PORT,
-    console.log(`Server running in ${process.env.NODE_ENV} mode on port ${PORT}`)
+    () => {
+        console.log(
+            `Server running in ${process.env.NODE_ENV} mode on port ${PORT}`
+        );
+    }
 );
 
 // Prevent Render from sleeping
 const PING_URL = "https://dr-shevale-server.onrender.com";
-setInterval(function() {
+
+setInterval(() => {
     https.get(PING_URL, (res) => {
         if (res.statusCode === 200 || res.statusCode === 404) {
             console.log("Keep-alive ping sent successfully. Render instance active.");
@@ -128,6 +151,7 @@ setInterval(function() {
 // Handle unhandled promise rejections
 process.on('unhandledRejection', (err, promise) => {
     console.log(`Error: ${err.message}`);
+
     // Close server & exit process
     server.close(() => process.exit(1));
 });
